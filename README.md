@@ -104,7 +104,7 @@ docker --version
 # Set Up Domain
 Buy a domain from any registrar.
 Add A Records in your DNS settings:
-### Example for n8n.codeproudly.com
+### Example for n8n.yourdomain.com
 ```
 A Record (Main) 
 Name: n8n 
@@ -118,7 +118,7 @@ Name: www.n8n
 Value: Your VPS IP 
 TTL: 60  
 Verify DNS: 
-nslookup n8n.codeproudly.com 
+nslookup n8n.yourdomain.com 
 ```
 
 ### Clone n8n Starter
@@ -128,7 +128,7 @@ sudo apt install git
 ```
 # Clone repo:
 ```
-git clone https://github.com/anirudhadamateg-25/n8n-setup-vps.git
+git clone https://github.com/anirudhadamateg-25/n8n-setup-vps-public-template.git
 ```
 ```
 cd n8n-setup-vps
@@ -180,12 +180,12 @@ sudo nano Caddyfile
 
 ### Paste and modify the following:
 ```
-n8n.codeproudly.com {
+n8n.yourdomain.com {
     reverse_proxy localhost:5678
 }
 
-www.n8n.codeproudly.com {
-    redir https://n8n.codeproudly.com{uri}
+www.n8n.yourdomain.com {
+    redir https://n8n.yourdomain.com{uri}
 }
 
 ``` 
@@ -197,5 +197,5 @@ sudo systemctl restart caddy
 ```
 
 ### Access Your n8n Instance
-Visit: https://codeproudly.com in your browser — your instance is now live! 🎉
+Visit: https://yourdomain.com in your browser — your instance is now live! 🎉
 
